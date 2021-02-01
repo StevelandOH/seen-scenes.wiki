@@ -24,9 +24,9 @@
   
 
 # /films
-  This page display all film sources
+  This page display all film sources \
   * GET /films
-  This page displays the single source
+  This page displays the single source \
   * GET /films/:id
   * POST /films/:id
 

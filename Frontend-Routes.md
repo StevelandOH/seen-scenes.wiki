@@ -9,11 +9,11 @@
   * GET /register
   * POST /register
 
-  ### /reels
+  ### /id/reels
   This page displays all user's reels
   * GET /reels
   * POST /reels
-  ### /reels/:id
+  ### /:id/reels/:id
   This page displays a single source reel
   * GET /reels/:id
 

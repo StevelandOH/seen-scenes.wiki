@@ -9,7 +9,7 @@
   * GET /register
   * POST /register
 
-  ### /id/reels
+  ### /:id/reels
   This page displays all user's reels
   * GET /reels
   * POST /reels

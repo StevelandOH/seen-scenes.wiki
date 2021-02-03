@@ -1,2 +1,2 @@
-<img src="./images/schema2.png"
+<img src="./images/schema.png"
      style="float: left; margin-right: 10px;" />
